@@ -1,0 +1,8 @@
+# Script output and input data - never commit client/user data
+*.csv
+*.txt
+*.xlsx
+*.log
+O365_Export/
+UserProfileExport/
+__pycache__/
